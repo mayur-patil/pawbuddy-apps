@@ -1,0 +1,16 @@
+{
+  "name": "pawbuddy-apps",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "web": "npm run dev --workspace=apps/web",
+    "mobile": "npm run start --workspace=apps/mobile",
+    "shared:build": "npm run build --workspace=packages/shared"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
